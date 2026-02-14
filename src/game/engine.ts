@@ -37,7 +37,7 @@ const collide = (a: RectEntity, b: RectEntity): boolean =>
   a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
 
 const spawnObstacle = (speed: number): Obstacle => {
-  const isBlock = Math.random() > 0.45;
+  const isBlock = Math.random() > 0.7;
   if (isBlock) {
     return {
       type: 'block',
