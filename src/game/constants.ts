@@ -19,7 +19,7 @@ export const COYOTE_TIME = 0.1;
 export const JUMP_BUFFER_TIME = 0.1;
 
 export const ENABLE_DOUBLE_JUMP = true;
-export const MAX_LIVES = 5;
+export const MAX_LIVES = 10;
 
 export const WIN_DISTANCE = 500;
 export const WIN_ROSES = 25;

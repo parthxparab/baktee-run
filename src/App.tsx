@@ -11,7 +11,7 @@ const EMPTY_STATS: GameStats = {
   distance: 0,
   roses: 0,
   score: 0,
-  lives: 5,
+  lives: 10,
   speed: 0,
   progress: 0,
 };

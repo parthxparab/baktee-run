@@ -40,7 +40,7 @@ npm run preview
 
 - Avoid incoming obstacles.
 - Collect hearts/roses for points.
-- You have 5 lives.
+- You have 10 lives.
 - Win by either:
   - reaching `500m`, or
   - collecting `25` roses.
